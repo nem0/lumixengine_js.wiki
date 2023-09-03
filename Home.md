@@ -1,3 +1,7 @@
+## Getting started
+
+This is a plugin and it's not installed by default in Lumix Engine. Install it like [any other plugin](https://github.com/nem0/LumixEngine/wiki/available-plugins).
+
 ## Basic script
 
 ```js

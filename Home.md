@@ -82,3 +82,11 @@ event.y_abs
 event.text
 ```
 
+## Debugger 
+
+JS can be debugger using VS code with Duktape debugger extension.
+
+<video src="https://user-images.githubusercontent.com/153526/262436956-6fead5ad-0e2c-448b-a7dd-aaf59527998f.mp4" data-canonical-src="https://user-images.githubusercontent.com/153526/262436956-6fead5ad-0e2c-448b-a7dd-aaf59527998f.mp4" controls="controls" muted="muted" class="d-block rounded-bottom-2 border-top width-fit" style="max-height:640px; min-height: 200px">
+</video>
+
+[Video](https://github.com/nem0/lumixengine_js/assets/153526/6fead5ad-0e2c-448b-a7dd-aaf59527998f)
